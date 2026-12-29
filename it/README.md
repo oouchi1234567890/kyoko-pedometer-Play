@@ -1,6 +1,6 @@
 <p align="right"><a href="../README.md">日本語</a> &nbsp;·&nbsp; <a href="../en/README.md">English</a> &nbsp;·&nbsp; <a href="../fr/README.md">Français</a> &nbsp;·&nbsp; <strong>Italiano</strong></p>
 
-<h1 align="center"><img src="../docs/readme/it/kyoko-pedometer-cover-it.png" width="100%" alt="Contapassi di Kyoko — Ogni giorno, al tuo passo"></h1>
+<h1 align="center"><img src="../docs/readme/it/kyoko-pedometer-cover-it.jpeg" width="100%" alt="Contapassi di Kyoko — L’ho creato per mia mamma, che ha 80 anni. Al tuo passo, in tutta serenità."></h1>
 
 <p align="center"><strong>Gratis e sempre senza pubblicità.</strong></p>
 

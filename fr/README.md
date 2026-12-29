@@ -1,6 +1,6 @@
 <p align="right"><a href="../README.md">日本語</a> &nbsp;·&nbsp; <a href="../en/README.md">English</a> &nbsp;·&nbsp; <strong>Français</strong> &nbsp;·&nbsp; <a href="../it/README.md">Italiano</a></p>
 
-<h1 align="center"><img src="../docs/readme/fr/kyoko-pedometer-cover-fr.png" width="100%" alt="Podomètre de Kyoko — Chaque jour, à votre rythme"></h1>
+<h1 align="center"><img src="../docs/readme/fr/kyoko-pedometer-cover-fr.jpeg" width="100%" alt="Podomètre de Kyoko — Je l’ai créé pour ma maman de 80 ans. Marchez l’esprit tranquille."></h1>
 
 <p align="center"><strong>Gratuit et sans publicité.</strong></p>
 
