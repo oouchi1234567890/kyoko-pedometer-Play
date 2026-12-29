@@ -36,7 +36,9 @@
 
 ## <img src="docs/readme/icons/circle-play.svg" width="30" height="30" align="absmiddle" alt=""> 計測を始める
 
-1. [初回の案内画面](docs/readme/ja/screens/welcome.png) で **「計測を始める」** を押し、「身体活動」を許可します。通知の許可は任意です。
+<p align="center"><a href="docs/readme/ja/screens/welcome.png"><img src="docs/readme/ja/screens/welcome.png" width="240" alt="「計測を始める」と「あとで始める」を選べる初回の案内画面"></a></p>
+
+1. 初回の案内画面で **「計測を始める」** を押し、「身体活動」を許可します。通知の許可は任意です。
 2. ホームに「計測中」と表示されたら、スマートフォンを持って歩きます。歩数が反映されるまで少し時間がかかることがあります。
 3. 休むときは「計測を休む」、再開するときは「計測を始める」を押します。休止中の歩数は加算されません。
 

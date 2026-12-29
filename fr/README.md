@@ -37,7 +37,9 @@ Dans **Historique**, touchez une date marquée d’un point pour voir le nombre 
 
 ## <img src="../docs/readme/icons/circle-play.svg" width="30" height="30" align="absmiddle" alt=""> Commencer à compter vos pas
 
-1. Sur l’[écran de bienvenue](../docs/readme/fr/screens/welcome.png), appuyez sur **Compter mes pas** et accordez l’autorisation **Activité physique**.
+<p align="center"><a href="../docs/readme/fr/screens/welcome.png"><img src="../docs/readme/fr/screens/welcome.png" width="240" alt="Écran de bienvenue avec les boutons « Compter mes pas » et « Plus tard »"></a></p>
+
+1. Sur l’écran de bienvenue, appuyez sur **Compter mes pas** et accordez l’autorisation **Activité physique**.
 2. Gardez votre téléphone sur vous en marchant. Si vous activez les notifications, vous pourrez y voir votre nombre de pas.
 3. Pour faire une pause, appuyez sur **Mettre en pause**. Pour reprendre, appuyez sur **Compter mes pas**.
 

@@ -34,7 +34,9 @@ In **History**, tap a date with a dot to see your steps and goal for that day. *
 
 ## <img src="../docs/readme/icons/circle-play.svg" width="30" height="30" align="absmiddle" alt=""> Start counting
 
-1. On the [welcome screen](../docs/readme/en/screens/welcome.png), tap **Start counting** and allow **Physical activity**. Notifications are optional.
+<p align="center"><a href="../docs/readme/en/screens/welcome.png"><img src="../docs/readme/en/screens/welcome.png" width="240" alt="Welcome screen with the options Start counting and Maybe later"></a></p>
+
+1. On the welcome screen, tap **Start counting** and allow **Physical activity**. Notifications are optional.
 2. Look for **Counting** on **Home** and carry your phone as you walk. The sensor may take a moment to update.
 3. Tap **Pause counting** to take a break. Tap **Start counting** to resume. Steps taken during a pause are excluded.
 

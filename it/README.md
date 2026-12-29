@@ -35,7 +35,9 @@ In **Storico**, tocca una data con un puntino sul calendario per vedere i passi 
 
 ## <img src="../docs/readme/icons/circle-play.svg" width="30" height="30" align="absmiddle" alt=""> Come iniziare a contare i passi
 
-1. Nella [schermata di benvenuto](../docs/readme/it/screens/welcome.png), tocca **Avvia conteggio** e concedi l’autorizzazione **Attività fisica**. Le notifiche sono facoltative. Se le attivi, puoi controllare i passi senza aprire l’app.
+<p align="center"><a href="../docs/readme/it/screens/welcome.png"><img src="../docs/readme/it/screens/welcome.png" width="240" alt="Schermata di benvenuto con i pulsanti «Avvia conteggio» e «Più tardi»"></a></p>
+
+1. Nella schermata di benvenuto, tocca **Avvia conteggio** e concedi l’autorizzazione **Attività fisica**. Le notifiche sono facoltative. Se le attivi, puoi controllare i passi senza aprire l’app.
 2. Porta il telefono con te mentre cammini. Per aggiungere il widget, tieni premuto uno spazio vuoto nella schermata Home del telefono e scegli **Widget → Contapassi di Kyoko**.
 3. Per fermare il conteggio, apri **Oggi** e tocca **Metti in pausa**. Per riprendere, tocca **Avvia conteggio**. I passi fatti durante la pausa non vengono aggiunti.
 
