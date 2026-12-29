@@ -1,4 +1,4 @@
-<p align="right"><a href="../PRIVACY.md">日本語</a> &nbsp;·&nbsp; <a href="../en/PRIVACY.md">English</a> &nbsp;·&nbsp; <strong>Français</strong> &nbsp;·&nbsp; <a href="../it/PRIVACY.md">Italiano</a></p>
+<p align="right"><a href="../PRIVACY.md">日本語</a> &nbsp;·&nbsp; <a href="../en/PRIVACY.md">English</a> &nbsp;·&nbsp; <strong>Français</strong> &nbsp;·&nbsp; <a href="../it/PRIVACY.md">Italiano</a> &nbsp;·&nbsp; <a href="../es/PRIVACY.md">Español</a></p>
 
 # Confidentialité du Podomètre de Kyoko
 

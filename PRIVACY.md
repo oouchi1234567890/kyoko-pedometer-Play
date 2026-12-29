@@ -1,4 +1,4 @@
-<p align="right"><strong>日本語</strong> &nbsp;·&nbsp; <a href="en/PRIVACY.md">English</a> &nbsp;·&nbsp; <a href="fr/PRIVACY.md">Français</a> &nbsp;·&nbsp; <a href="it/PRIVACY.md">Italiano</a></p>
+<p align="right"><strong>日本語</strong> &nbsp;·&nbsp; <a href="en/PRIVACY.md">English</a> &nbsp;·&nbsp; <a href="fr/PRIVACY.md">Français</a> &nbsp;·&nbsp; <a href="it/PRIVACY.md">Italiano</a> &nbsp;·&nbsp; <a href="es/PRIVACY.md">Español</a></p>
 
 # 京子せんせいの歩数計のプライバシーについて
 

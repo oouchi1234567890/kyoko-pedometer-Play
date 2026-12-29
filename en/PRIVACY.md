@@ -1,4 +1,4 @@
-<p align="right"><a href="../PRIVACY.md">日本語</a> &nbsp;·&nbsp; <strong>English</strong> &nbsp;·&nbsp; <a href="../fr/PRIVACY.md">Français</a> &nbsp;·&nbsp; <a href="../it/PRIVACY.md">Italiano</a></p>
+<p align="right"><a href="../PRIVACY.md">日本語</a> &nbsp;·&nbsp; <strong>English</strong> &nbsp;·&nbsp; <a href="../fr/PRIVACY.md">Français</a> &nbsp;·&nbsp; <a href="../it/PRIVACY.md">Italiano</a> &nbsp;·&nbsp; <a href="../es/PRIVACY.md">Español</a></p>
 
 # Privacy notice for Kyoko’s Pedometer
 

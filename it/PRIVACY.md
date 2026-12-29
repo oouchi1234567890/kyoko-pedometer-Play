@@ -1,4 +1,4 @@
-<p align="right"><a href="../PRIVACY.md">日本語</a> &nbsp;·&nbsp; <a href="../en/PRIVACY.md">English</a> &nbsp;·&nbsp; <a href="../fr/PRIVACY.md">Français</a> &nbsp;·&nbsp; <strong>Italiano</strong></p>
+<p align="right"><a href="../PRIVACY.md">日本語</a> &nbsp;·&nbsp; <a href="../en/PRIVACY.md">English</a> &nbsp;·&nbsp; <a href="../fr/PRIVACY.md">Français</a> &nbsp;·&nbsp; <strong>Italiano</strong> &nbsp;·&nbsp; <a href="../es/PRIVACY.md">Español</a></p>
 
 # Informativa sulla privacy di Contapassi di Kyoko
 

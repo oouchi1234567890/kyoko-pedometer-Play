@@ -1,4 +1,4 @@
-<p align="right"><a href="../README.md">日本語</a> &nbsp;·&nbsp; <strong>English</strong> &nbsp;·&nbsp; <a href="../fr/README.md">Français</a> &nbsp;·&nbsp; <a href="../it/README.md">Italiano</a></p>
+<p align="right"><a href="../README.md">日本語</a> &nbsp;·&nbsp; <strong>English</strong> &nbsp;·&nbsp; <a href="../fr/README.md">Français</a> &nbsp;·&nbsp; <a href="../it/README.md">Italiano</a> &nbsp;·&nbsp; <a href="../es/README.md">Español</a></p>
 
 <h1 align="center"><img src="../docs/readme/en/kyoko-pedometer-cover-en.jpeg" width="100%" alt="Kyoko-sensei’s Pedometer — A gentle pedometer made for my 80-year-old mom"></h1>
 
@@ -9,7 +9,7 @@ The app isn’t available for download yet. We’ll add the Google Play link her
 
 The app appears on your phone as **Kyoko’s Pedometer**. Open it after a walk to see today’s steps, your estimated distance and how many steps you have left to reach your goal. You’ll need a phone with **Android 13 or later and a step sensor**. The app works offline without an account.
 
-**One app includes four languages.** Android chooses Japanese, English, French or Italian from your preferred languages. If none match, the app uses English. You can also select a language just for this app in Android’s language settings. Changing languages keeps your history, goals and settings.
+**One app includes five languages.** Android chooses Japanese, English, French, Italian or Spanish from your preferred languages. If none match, the app uses English. You can also select a language just for this app in Android’s language settings. Changing languages keeps your history, goals and settings.
 
 <p align="center"><a href="#start">Start counting</a> &nbsp;·&nbsp; <a href="#appearance">Appearance</a> &nbsp;·&nbsp; <a href="#backup">Backups</a></p>
 

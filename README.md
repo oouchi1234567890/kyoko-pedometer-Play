@@ -1,4 +1,4 @@
-<p align="right"><strong>日本語</strong> &nbsp;·&nbsp; <a href="en/README.md">English</a> &nbsp;·&nbsp; <a href="fr/README.md">Français</a> &nbsp;·&nbsp; <a href="it/README.md">Italiano</a></p>
+<p align="right"><strong>日本語</strong> &nbsp;·&nbsp; <a href="en/README.md">English</a> &nbsp;·&nbsp; <a href="fr/README.md">Français</a> &nbsp;·&nbsp; <a href="it/README.md">Italiano</a> &nbsp;·&nbsp; <a href="es/README.md">Español</a></p>
 
 <h1 align="center"><img src="docs/readme/ja/kyoko-pedometer-cover-ja.jpeg" width="100%" alt="京子せんせいの歩数計　80歳の母のために作った、やさしい歩数計"></h1>
 
@@ -11,7 +11,7 @@
 
 **京子せんせいの歩数計**は、**Android 13以降で歩数センサーを搭載したスマートフォン**で使えます。アカウント登録は不要で、インストール後はオフラインで使えます。
 
-**1つのアプリで4言語に対応しています。** 端末の優先言語に合わせて日本語、英語、フランス語、イタリア語のいずれかを表示します。一致する言語がない場合は英語になります。Androidの「アプリの言語」で、このアプリだけの言語も選べます。言語を変えても歩数や目標、設定はそのままです。
+**1つのアプリで5言語に対応しています。** 端末の優先言語に合わせて日本語、英語、フランス語、イタリア語、スペイン語のいずれかを表示します。一致する言語がない場合は英語になります。Androidの「アプリの言語」で、このアプリだけの言語も選べます。言語を変えても歩数や目標、設定はそのままです。
 
 <p align="center"><a href="#start">計測を始める</a> &nbsp;·&nbsp; <a href="#appearance">着せ替え</a> &nbsp;·&nbsp; <a href="#backup">記録の引き継ぎ</a></p>
 

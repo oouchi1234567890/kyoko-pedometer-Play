@@ -1,4 +1,4 @@
-<p align="right"><a href="../README.md">日本語</a> &nbsp;·&nbsp; <a href="../en/README.md">English</a> &nbsp;·&nbsp; <strong>Français</strong> &nbsp;·&nbsp; <a href="../it/README.md">Italiano</a></p>
+<p align="right"><a href="../README.md">日本語</a> &nbsp;·&nbsp; <a href="../en/README.md">English</a> &nbsp;·&nbsp; <strong>Français</strong> &nbsp;·&nbsp; <a href="../it/README.md">Italiano</a> &nbsp;·&nbsp; <a href="../es/README.md">Español</a></p>
 
 <h1 align="center"><img src="../docs/readme/fr/kyoko-pedometer-cover-fr.jpeg" width="100%" alt="Podomètre de Kyoko — Je l’ai créé pour ma maman de 80 ans. Marchez l’esprit tranquille."></h1>
 
@@ -10,7 +10,7 @@ Le lien vers Google Play sera ajouté ici dès sa sortie.</p>
 
 Le **Podomètre de Kyoko** affiche vos pas du jour, la distance estimée et le nombre de pas qui vous séparent de votre objectif. Il fonctionne hors ligne, sans inscription. Il vous faut un téléphone équipé d’un **capteur de pas** et d’**Android 13 ou version ultérieure**.
 
-La version 0.3.0 réunit quatre langues dans une seule application. Android choisit automatiquement le japonais, l’anglais, le français ou l’italien selon vos préférences. Si aucune de vos langues n’est disponible, l’application s’affiche en anglais.
+La version 0.4.0 réunit cinq langues dans une seule application. Android choisit automatiquement le japonais, l’anglais, le français, l’italien ou l’espagnol selon vos préférences. Si aucune de vos langues n’est disponible, l’application s’affiche en anglais.
 
 Vous pouvez aussi choisir **Français** dans les paramètres de langue de l’application sur Android. En changeant de langue, vous conservez votre historique, vos objectifs et vos réglages.
 

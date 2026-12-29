@@ -1,4 +1,4 @@
-<p align="right"><a href="../README.md">日本語</a> &nbsp;·&nbsp; <a href="../en/README.md">English</a> &nbsp;·&nbsp; <a href="../fr/README.md">Français</a> &nbsp;·&nbsp; <strong>Italiano</strong></p>
+<p align="right"><a href="../README.md">日本語</a> &nbsp;·&nbsp; <a href="../en/README.md">English</a> &nbsp;·&nbsp; <a href="../fr/README.md">Français</a> &nbsp;·&nbsp; <strong>Italiano</strong> &nbsp;·&nbsp; <a href="../es/README.md">Español</a></p>
 
 <h1 align="center"><img src="../docs/readme/it/kyoko-pedometer-cover-it.jpeg" width="100%" alt="Contapassi di Kyoko — L’ho creato per mia mamma, che ha 80 anni. Al tuo passo, in tutta serenità."></h1>
 
@@ -10,7 +10,7 @@ Appena sarà pubblicata, troverai qui il link a Google Play.</p>
 
 Con **Contapassi di Kyoko** puoi vedere a colpo d’occhio quanti passi hai fatto oggi e quanti ne mancano al tuo obiettivo. Ti serve uno smartphone con **Android 13 o successivo e un sensore contapassi**. L’app funziona offline, senza registrazione.
 
-La versione **0.3.0** include italiano, francese, inglese e giapponese. L’app segue automaticamente le preferenze linguistiche del telefono. Se nessuna delle lingue preferite è disponibile, usa l’inglese. Puoi anche scegliere la lingua solo per questa app nelle impostazioni di Android. Cambiando lingua conservi lo storico, l’obiettivo e le impostazioni.
+La versione **0.4.0** include italiano, spagnolo, francese, inglese e giapponese. L’app segue automaticamente le preferenze linguistiche del telefono. Se nessuna delle lingue preferite è disponibile, usa l’inglese. Puoi anche scegliere la lingua solo per questa app nelle impostazioni di Android. Cambiando lingua conservi lo storico, l’obiettivo e le impostazioni.
 
 <p align="center"><a href="#start">Primi passi</a> &nbsp;·&nbsp; <a href="#appearance">Aspetto</a> &nbsp;·&nbsp; <a href="#backup">Backup</a></p>
 
